@@ -12,6 +12,9 @@ To create the solid model from given drawing and section the solid model
 
 ## PROCEDURE:
 <img width="300" height="200" alt="Screenshot 2026-11-30 203546" src="https://github.com/user-attachments/assets/9cec026e-e413-4e18-872d-12f5d50db8b3" />                                       
+
+
+
 1.Create a new sketch on the XZ plane.                                                                                                                                                      
 2.Draw a center line to represent the central axis of the glass.                                                                                                                            
 3.Draw the base profile using lines and arcs to create the circular stand.                                                                                                                  
@@ -22,6 +25,10 @@ To create the solid model from given drawing and section the solid model
 8.Close the sketch profile and check that it is properly connected to the central axis.                                                                                                     
 9.Select the Revolve tool and choose the vertical center line as the axis. 
 10.Set the revolve angle to 360° to create the complete 3D wine glass.
+
+
+
+
 ## INPUT:
 <img width="300" height="200" alt="Screenshot 2026-11-30 203527" src="https://github.com/user-attachments/assets/4a7843c6-ca6b-4254-b372-23ce85c05021" />
 
